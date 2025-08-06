@@ -138,7 +138,7 @@ struct DeveloperProfile {
    If you enjoy my work, want to contribute or hire me, feel free to reach out or support what I do: <br><br> 
 </div> 
 <div align="center"> 
-  <a href="https://buymeacoffee.com/sushobhit" target="_blank"> 
+  <a href="https://buymeacoffee.com/ruchinsomal" target="_blank"> 
     <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee" width="174"> 
   </a> 
 </div>
