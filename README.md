@@ -2,7 +2,7 @@
   <img 
     src="https://visitor-badge.laobi.icu/badge?page_id=ruchinsomal&title=Visitors" alt="Visitor count" /> 
 </p> 
-<img src="" /> 
+<img src="https://github.com/ruchinsomal/ruchinsomal/blob/main/header.png" /> 
 <div align="center">
   
 **🌐 Connect with me:**
